@@ -1,0 +1,7 @@
+torch
+numpy
+PyWavelets
+lorem
+streamlit
+matplotlib
+pandas
